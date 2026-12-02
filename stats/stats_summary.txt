@@ -1,0 +1,33 @@
+STATS  lift>=2  weight>=5  nodes=343016  N=2548  edges=2,797,635,191
+same-chromosome edges: 147,212,608  mean weight 19.191  mean lift 3.067
+cross-chromosome edges: 2,650,422,583  mean weight 18.874  mean lift 3.053
+degree: min 0  p25 4660  median 10541  p75 22597  p90 40232  p99 77079  max 80192  mean 16312.0  nodes with degree 0: 38039
+degree by node support band:
+  support 25-49: nodes 106,471  mean degree 14668.3  median 10736  max 41713
+  support 50-99: nodes 58,989  mean degree 20901.9  median 14672  max 62741
+  support 100-249: nodes 52,884  mean degree 29321.4  median 19604  max 79540
+  support 250-499: nodes 41,253  mean degree 23161.0  median 12510  max 80192
+  support 500-999: nodes 35,105  mean degree 8129.5  median 1795  max 79768
+  support 1000-1274: nodes 12,306  mean degree 736.1  median 9  max 60803
+  support 1275-2548: nodes 36,008  mean degree 0.0  median 0  max 0
+top 20 hubs (node, chr, support, degree):
+  chr15_80246423-80279818_cluster32  chr15  272  80192
+  chr2_114830045-114855450_cluster13  chr2  366  80024
+  chr2_213712841-213763147_cluster1  chr2  318  79983
+  chr12_129555076-129583075_cluster13  chr12  302  79974
+  chr5_120996196-121142620_cluster100  chr5  353  79970
+  chr22_35519727-35559256_cluster37  chr22  407  79965
+  chr6_101648975-101720497_cluster2  chr6  437  79947
+  chr9_38505885-38555504_cluster348  chr9  297  79944
+  chr7_17093854-17147438_cluster60  chr7  356  79943
+  chr16_12825623-12867223_cluster71  chr16  467  79940
+  chr6_92987389-93017419_cluster15  chr6  401  79902
+  chr11_13185118-13207189_cluster7  chr11  305  79886
+  chr1_88986857-89052437_cluster128  chr1  389  79878
+  chr5_108472488-108547490_cluster13  chr5  386  79855
+  chr9_73818479-73869430_cluster18  chr9  277  79852
+  chr14_23696463-23726213_cluster56  chr14  414  79844
+  chr2_68031315-68115898_cluster473  chr2  433  79830
+  chr15_74167701-74190534_cluster4  chr15  406  79828
+  chr9_25004652-25034307_cluster19  chr9  332  79815
+  chr4_148641125-148698223_cluster112  chr4  423  79783
